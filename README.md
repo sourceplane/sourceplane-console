@@ -1,5 +1,11 @@
 # Sourceplane SaaS
 
+<!-- orunbase:about:start -->
+> **From [Sourceplane](https://sourceplane.ai)**, the team behind [Orunbase](https://orunbase.com), the foundation for your software factory, and [orun](https://orun.dev/), platform discipline as code: standards, guardrails and pipelines written down as intent so coding agents work within them.
+>
+> [Orunbase baselines](https://orunbase.com/baselines/) · [orun on GitHub](https://github.com/sourceplane/orun)
+<!-- orunbase:about:end -->
+
 This repository contains the Sourceplane SaaS starter bootstrap scaffold and spec pack. The implementation remains spec-led: later tasks should treat the files under `specs/` as normative and add behavior without collapsing the extraction seams defined in the constitution.
 
 ## What Exists Today
